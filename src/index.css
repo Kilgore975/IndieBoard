@@ -1,0 +1,82 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --color-gf-bg: #0f0f13;
+  --color-gf-surface: #1a1a23;
+  --color-gf-elevated: #24242f;
+  --color-gf-border: rgba(255, 255, 255, 0.06);
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background: var(--color-gf-bg);
+  color: #e4e4e7;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Markdown preview in object detail */
+.gf-md h1,
+.gf-md h2,
+.gf-md h3 {
+  font-weight: 600;
+  margin: 0.75em 0 0.35em;
+  color: #fafafa;
+}
+.gf-md h1 {
+  font-size: 1.25rem;
+}
+.gf-md h2 {
+  font-size: 1.1rem;
+}
+.gf-md h3 {
+  font-size: 1rem;
+}
+.gf-md p {
+  margin: 0 0 0.5em;
+}
+.gf-md ul {
+  margin: 0 0 0.5em;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+.gf-md strong {
+  font-weight: 600;
+  color: #fafafa;
+}
+.gf-md em {
+  font-style: italic;
+}
+.gf-md a.gf-wiki {
+  color: #a78bfa;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+.gf-md a.gf-wiki:hover {
+  color: #c4b5fd;
+}
+
+.cy-container:focus {
+  outline: none;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+select:focus-visible,
+[role='button']:focus-visible {
+  outline: 2px solid rgba(139, 92, 246, 0.5);
+  outline-offset: 2px;
+}
